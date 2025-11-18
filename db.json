@@ -1,0 +1,29 @@
+{
+  "metro": [
+    {
+      "station": "TechnoPark",
+      "arrivalTime": "10:00",
+      "departureTime": "10:05",
+      "id": "d324"
+    },
+    {
+      "id": "fc4f",
+      "station": "Sreekaryam",
+      "arrivalTime": "10:20",
+      "departureTime": "10:25"
+    },
+    {
+      "id": "9438",
+      "station": "Ulloor",
+      "arrivalTime": "10:30",
+      "departureTime": "10:35"
+    },
+    {
+      "id": "4084",
+      "station": "east fort",
+      "arrivalTime": "11:11",
+      "departureTime": "11:01"
+    }
+  ]
+  
+}
